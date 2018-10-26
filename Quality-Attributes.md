@@ -32,4 +32,13 @@ Scenario
 
 Stimulus Source -----Stimulus--> Artifact(Environment)---Response--> Response Measure
 
+# ATAM
+
+3 different groups of participants
+
+Evaluation Team  Peers, Designers, Outsiders
+
+Project Decision Managers
+
+Architectures Stakeholder
 
