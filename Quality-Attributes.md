@@ -45,3 +45,17 @@ Architectures Stakeholder
 Categorize in one of these:
 
 SensitivityPoint    Trade-offs     Risk       Non-Risk
+
+
+
+ATAM
+
+Tradeoff -> A user must create  or have an account to use the app
+
+Risk  ->  It takes less than 1 second to complete any given task
+			User data must be in shared storage
+
+SensitivityPoint -> User can access theri data from the Sharing Web App
+
+Non Risk -> A user cannot place a bid on their own items
+                A User can only edit items they own
