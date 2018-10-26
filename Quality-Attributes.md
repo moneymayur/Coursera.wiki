@@ -42,3 +42,6 @@ Project Decision Managers
 
 Architectures Stakeholder
 
+Categorize in one of these:
+
+SensitivityPoint    Trade-offs     Risk       Non-Risk
