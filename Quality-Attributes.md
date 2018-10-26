@@ -28,5 +28,8 @@ Quality Attributes
 
 * Usability
 
+Scenario
+
+Stimulus Source -----Stimulus--> Artifact(Environment)---Response--> Response Measure
 
 
