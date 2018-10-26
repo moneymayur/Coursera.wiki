@@ -7,3 +7,26 @@ Re usability -> Allows you to take functionality or parts of a system and use it
 Flexibility -> Systems ability to adapt to future requirements changes in a timely and cost efficient manner
 
 Modifiability -> Ease at which your system is able to handle changes to functions, incorporating new functionality, or remove existing one -> most costly quality attribute
+
+Testability -> How easy it is to demonstrate errors through executable tests
+
+Conceptuality -> Consistency across the entire system,such as following naming conventions
+
+
+
+Quality Attributes
+
+* Availability
+
+* Security
+
+* Interoperability
+
+* DataIntegrity -> Who can see the data and who can change it.
+
+* Performance 
+
+* Usability
+
+
+
