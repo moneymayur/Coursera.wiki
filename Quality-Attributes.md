@@ -46,6 +46,16 @@ Categorize in one of these:
 
 SensitivityPoint    Trade-offs     Risk       Non-Risk
 
+• Discover risks - alternatives that might create future
+problems in some quality attribute
+• Discover non-risks - decisions that promote qualities
+that help realize business/mission goals
+• Discover sensitivity points - alternatives for which a
+slight change makes a significant difference in some
+quality attribute
+• Discover tradeoffs - decisions affecting more than
+one quality attribute 
+
 
 
 ATAM
